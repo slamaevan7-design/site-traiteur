@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les Compagnons de Valauris | Maçonnerie Générale, Pierre & Bâti Ancien</title>
+  <meta name="description" content="Les Compagnons de Valauris — Artisan maçon à Valauris-sur-Verdon (04990). Rénovation de bâti ancien, taille de pierre, gros œuvre et aménagements extérieurs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            calcaire: '#F8F6F1',
+            lin: '#EFECE4',
+            anthracite: '#1E1D1B',
+            terracotta: '#B85A3A',
+            bronze: '#C5A059',
+            pierre: '#6E6A63'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #F8F6F1;
+      color: #1E1D1B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    h1, h2, h3, h4, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .glass-nav {
+      background: rgba(248, 246, 241, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(30, 29, 27, 0.08);
+    }
+    .stone-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .stone-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -15px rgba(30, 29, 27, 0.12);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-terracotta selection:text-white">
+
+  <!-- Bandeau d'information site fictif -->
+  <div class="bg-anthracite text-calcaire/90 text-xs py-2 px-4 text-center tracking-wide border-b border-white/10">
+    SITE DE DÉMONSTRATION FICTIF — Entreprise, coordonnées et numéros de test à des fins d'aperçu web.
+  </div>
+
+  <!-- Navigation fixe -->
+  <header class="sticky top-0 z-40 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#accueil" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-sm bg-anthracite text-calcaire flex items-center justify-center border border-bronze/40 shadow-sm group-hover:border-terracotta transition-colors">
+          <svg class="w-6 h-6 text-bronze" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75">
+            <path d="M5 27V15C5 8.92487 9.92487 4 16 4C22.0751 4 27 8.92487 27 15V27" />
+            <path d="M9 27V15C9 11.134 12.134 8 16 8C19.866 8 23 11.134 23 15V27" />
+            <line x1="16" y1="8" x2="16" y2="23" stroke="#B85A3A" />
+            <polygon points="16,26 14,22 18,22" fill="#B85A3A" stroke="none" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-editorial text-xl sm:text-2xl font-bold tracking-tight text-anthracite leading-none">
+            Les Compagnons de Valauris
+          </span>
+          <span class="block text-[11px] uppercase tracking-[0.2em] text-pierre mt-1">
+            Maçonnerie & Pierre • Verdon
+          </span>
+        </div>
+      </a>
+
+      <!-- Menu Desktop -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-anthracite/85">
+        <a href="#savoir-faire" class="hover:text-terracotta transition-colors">Savoir-faire</a>
+        <a href="#realisations" class="hover:text-terracotta transition-colors">Réalisations</a>
+        <a href="#garanties" class="hover:text-terracotta transition-colors">Décennale & Engagements</a>
+        <a href="#atelier" class="hover:text-terracotta transition-colors">L'Atelier</a>
+        <a href="#contact" class="hover:text-terracotta transition-colors">Contact</a>
+      </nav>
+
+      <!-- Actions Desktop -->
+      <div class="hidden sm:flex items-center gap-4">
+        <a href="tel:0400000000" class="text-sm font-semibold text-anthracite hover:text-terracotta transition-colors flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-terracotta" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+          </svg>
+          04 00 00 00 00
+        </a>
+        <a href="#devis" class="px-5 py-2.5 bg-anthracite text-calcaire text-sm font-medium rounded-sm hover:bg-terracotta transition-colors">
+          Étude & Devis
+        </a>
+      </div>
+
+      <!-- Bouton Menu Mobile -->
+      <button id="mobile-menu-btn" aria-label="Ouvrir le menu" class="lg:hidden p-2 rounded-sm text-anthracite hover:bg-lin">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Tiroir Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-calcaire border-t border-anthracite/10 px-4 pt-4 pb-6 space-y-4">
+      <nav class="flex flex-col space-y-3 text-base font-medium">
+        <a href="#savoir-faire" class="mobile-link py-1.5 border-b border-anthracite/5">Savoir-faire</a>
+        <a href="#realisations" class="mobile-link py-1.5 border-b border-anthracite/5">Réalisations</a>
+        <a href="#garanties" class="mobile-link py-1.5 border-b border-anthracite/5">Décennale & Engagements</a>
+        <a href="#atelier" class="mobile-link py-1.5 border-b border-anthracite/5">L'Atelier</a>
+        <a href="#contact" class="mobile-link py-1.5">Contact</a>
+      </nav>
+      <div class="pt-2 grid grid-cols-1 gap-2.5">
+        <a href="tel:0400000000" class="w-full py-2.5 text-center border border-anthracite/20 rounded-sm text-sm font-semibold">
+          Fixe : 04 00 00 00 00
+        </a>
+        <a href="tel:0600000000" class="w-full py-2.5 text-center border border-anthracite/20 rounded-sm text-sm font-semibold">
+          Chantier : 06 00 00 00 00
+        </a>
+        <a href="#devis" class="mobile-link w-full py-3 text-center bg-terracotta text-white rounded-sm text-sm font-semibold">
+          Demander une étude chiffrée
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="accueil" class="relative overflow-hidden bg-lin/70 border-b border-anthracite/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-calcaire border border-bronze/40 text-xs uppercase tracking-[0.18em] text-anthracite font-semibold">
+          <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+          Artisans Bâtisseurs • Valauris-sur-Verdon (04990)
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-anthracite leading-[1.08]">
+          L'art de bâtir la pierre et de pérenniser le <span class="italic text-terracotta font-semibold">patrimoine provençal</span>.
+        </h1>
+        <p class="text-base sm:text-lg text-pierre max-w-2xl leading-relaxed">
+          De la restauration de bastides en pierre sèche aux extensions contemporaines en béton architectonique, nous accompagnons vos projets de maçonnerie générale avec la rigueur du geste artisanal et la sécurité d'une garantie décennale complète.
+        </p>
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#devis" class="px-7 py-3.5 bg-anthracite text-calcaire font-medium rounded-sm hover:bg-terracotta transition-colors">
+            Chiffrer mon projet
+          </a>
+          <a href="#realisations" class="px-7 py-3.5 bg-calcaire text-anthracite border border-anthracite/20 font-medium rounded-sm hover:border-anthracite transition-colors">
+            Découvrir nos chantiers
+          </a>
+        </div>
+        <!-- Chiffres clés -->
+        <div class="pt-8 grid grid-cols-3 gap-6 border-t border-anthracite/10 max-w-xl">
+          <div>
+            <span class="block font-editorial text-3xl sm:text-4xl font-bold text-anthracite">22 ans</span>
+            <span class="text-xs text-pierre uppercase tracking-wider">D'expérience terrain</span>
+          </div>
+          <div>
+            <span class="block font-editorial text-3xl sm:text-4xl font-bold text-terracotta">100 %</span>
+            <span class="text-xs text-pierre uppercase tracking-wider">Garantie Décennale</span>
+          </div>
+          <div>
+            <span class="block font-editorial text-3xl sm:text-4xl font-bold text-anthracite">45 km</span>
+            <span class="text-xs text-pierre uppercase tracking-wider">Autour de Valauris</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visuel architectural éditorial -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-sm overflow-hidden shadow-2xl border border-anthracite/10 bg-anthracite aspect-[4/5]">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+            alt="Façade en pierre naturelle restaurée en Provence"
+            class="w-full h-full object-cover opacity-90"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-anthracite/85 via-anthracite/20 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6 p-5 bg-calcaire/95 backdrop-blur-sm rounded-sm border-l-4 border-terracotta">
+            <p class="font-editorial text-xl font-bold text-anthracite">
+              Enduits à la chaux aérienne & pierres de taille
+            </p>
+            <p class="text-xs text-pierre mt-1">
+              Respect de la perspirance des murs anciens et des prescriptions des Architectes des Bâtiments de France.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Savoir-Faire -->
+  <section id="savoir-faire" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mb-14">
+      <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Nos Pôles de Compétence</span>
+      <h2 class="text-3xl sm:text-5xl font-bold text-anthracite mt-2">
+        Une maîtrise complète du gros œuvre et de la pierre naturelle
+      </h2>
+      <p class="text-pierre mt-4 text-base sm:text-lg">
+        Chaque intervention fait l'objet d'un diagnostic structurel préalable, du choix des mortiers adaptés au support jusqu'aux finitions soignées.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Carte 1 -->
+      <article class="stone-card bg-white p-7 rounded-sm border border-anthracite/10 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-bronze tracking-widest uppercase">01 • Patrimoine</span>
+          <h3 class="text-2xl font-bold text-anthracite mt-2 mb-3">Bâti Ancien & Pierre Sèche</h3>
+          <p class="text-sm text-pierre leading-relaxed">
+            Restauration de mas et bastides, rejointoiement à la chaux naturelle NHL, reprise en sous-œuvre, création d'ouvertures avec linteaux pierre et murs de restanques.
+          </p>
+        </div>
+        <button onclick="selectPrestation('Bâti Ancien & Pierre Sèche')" class="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-terracotta hover:text-anthracite transition-colors">
+          Chiffrer ce pôle →
+        </button>
+      </article>
+
+      <!-- Carte 2 -->
+      <article class="stone-card bg-white p-7 rounded-sm border border-anthracite/10 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-bronze tracking-widest uppercase">02 • Structure</span>
+          <h3 class="text-2xl font-bold text-anthracite mt-2 mb-3">Gros Œuvre & Extensions</h3>
+          <p class="text-sm text-pierre leading-relaxed">
+            Fondations armées, élévation de murs porteurs, dalles béton, planchers hourdis, agrandissements de maisons individuelles et création de garages intégrés.
+          </p>
+        </div>
+        <button onclick="selectPrestation('Gros Œuvre & Extensions')" class="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-terracotta hover:text-anthracite transition-colors">
+          Chiffrer ce pôle →
+        </button>
+      </article>
+
+      <!-- Carte 3 -->
+      <article class="stone-card bg-white p-7 rounded-sm border border-anthracite/10 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-bronze tracking-widest uppercase">03 • Façades</span>
+          <h3 class="text-2xl font-bold text-anthracite mt-2 mb-3">Enduits Chaux & Couverture</h3>
+          <p class="text-sm text-pierre leading-relaxed">
+            Piquage d'anciens enduits ciment, application d'enduits traditionnels talochés ou grattés à la chaux, réfection de toitures en tuiles canal et génoises.
+          </p>
+        </div>
+        <button onclick="selectPrestation('Enduits Chaux & Couverture')" class="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-terracotta hover:text-anthracite transition-colors">
+          Chiffrer ce pôle →
+        </button>
+      </article>
+
+      <!-- Carte 4 -->
+      <article class="stone-card bg-white p-7 rounded-sm border border-anthracite/10 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-bronze tracking-widest uppercase">04 • Extérieurs</span>
+          <h3 class="text-2xl font-bold text-anthracite mt-2 mb-3">Terrasses, Bassins & Murets</h3>
+          <p class="text-sm text-pierre leading-relaxed">
+            Dallages en pierre de Bourgogne ou travertin, plages de piscine, bassins maçonnés traditionnels, escaliers extérieurs, piliers de portail et clôtures minérales.
+          </p>
+        </div>
+        <button onclick="selectPrestation('Terrasses, Bassins & Murets')" class="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-terracotta hover:text-anthracite transition-colors">
+          Chiffrer ce pôle →
+        </button>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section Réalisations avec Filtres & Modale -->
+  <section id="realisations" class="py-20 lg:py-28 bg-lin/70 border-y border-anthracite/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Portfolio Chantiers</span>
+          <h2 class="text-3xl sm:text-5xl font-bold text-anthracite mt-2">
+            Réalisations récentes autour du Verdon
+          </h2>
+        </div>
+
+        <!-- Filtres -->
+        <div class="flex flex-wrap gap-2" id="project-filters">
+          <button data-filter="all" class="filter-btn active px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-sm bg-anthracite text-calcaire">
+            Tous les chantiers
+          </button>
+          <button data-filter="pierre" class="filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-sm bg-calcaire text-anthracite border border-anthracite/15 hover:border-anthracite">
+            Pierre & Ancien
+          </button>
+          <button data-filter="extension" class="filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-sm bg-calcaire text-anthracite border border-anthracite/15 hover:border-anthracite">
+            Gros Œuvre
+          </button>
+          <button data-filter="exterieur" class="filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-sm bg-calcaire text-anthracite border border-anthracite/15 hover:border-anthracite">
+            Extérieurs & Bassins
+          </button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8" id="projects-grid">
+        <!-- Projet 1 -->
+        <div class="project-item stone-card bg-calcaire rounded-sm overflow-hidden border border-anthracite/10 cursor-pointer" data-category="pierre"
+             onclick="openProjectModal('Restauration d’une bastide du XVIIIe siècle', 'Valauris-sur-Verdon (04990)', 'Piquage intégral des façades cimentées, rejointoiement à la chaux aérienne teintée aux ocres locaux, remplacement de trois linteaux en pierre de taille et réfection des génoises double rang.', '14 semaines', 'Chaux Saint-Astier NHL 3.5 • Pierre calcaire locale')">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Bastide pierre restaurée" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] uppercase tracking-widest text-terracotta font-bold">Pierre & Bâti Ancien</span>
+            <h3 class="text-2xl font-bold text-anthracite mt-1">Bastide du XVIIIe siècle</h3>
+            <p class="text-sm text-pierre mt-2">Rejointoiement à la chaux aérienne et taille de linteaux sur mesure.</p>
+            <span class="inline-block mt-4 text-xs font-semibold underline underline-offset-4 text-anthracite">Voir la fiche chantier</span>
+          </div>
+        </div>
+
+        <!-- Projet 2 -->
+        <div class="project-item stone-card bg-calcaire rounded-sm overflow-hidden border border-anthracite/10 cursor-pointer" data-category="extension"
+             onclick="openProjectModal('Extension contemporaine et ouverture mur porteur', 'Saint-Clair-des-Collines', 'Création d’une extension de 42 m² en maçonnerie isolante, pose d’un profilé métallique IPN de 5,40 m avec jambages béton armé et plancher chauffant.', '9 semaines', 'Brique isolante R=1.5 • Béton C25/30 • Acier S235')">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Extension contemporaine maison" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] uppercase tracking-widest text-terracotta font-bold">Gros Œuvre & Structure</span>
+            <h3 class="text-2xl font-bold text-anthracite mt-1">Extension & Ouverture Porteuse</h3>
+            <p class="text-sm text-pierre mt-2">Agrandissement de 42 m² et reprise en sous-œuvre sur mur de 60 cm.</p>
+            <span class="inline-block mt-4 text-xs font-semibold underline underline-offset-4 text-anthracite">Voir la fiche chantier</span>
+          </div>
+        </div>
+
+        <!-- Projet 3 -->
+        <div class="project-item stone-card bg-calcaire rounded-sm overflow-hidden border border-anthracite/10 cursor-pointer" data-category="exterieur"
+             onclick="openProjectModal('Restanques en pierre sèche et bassin provençal', 'Montmeyan-le-Haut', 'Édification de 28 mètres linéaires de murs de soutènement en pierre sèche drainants, dallage en travertin vieilli et bassin maçonné à débordement.', '11 semaines', 'Pierre sèche de pays • Travertin 40x60 • Enduit hydrofuge')">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80" alt="Terrasse pierre et bassin" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] uppercase tracking-widest text-terracotta font-bold">Extérieurs & Bassins</span>
+            <h3 class="text-2xl font-bold text-anthracite mt-1">Restanques & Bassin Maçonné</h3>
+            <p class="text-sm text-pierre mt-2">Murs de soutènement en pierre sèche et terrassement paysager.</p>
+            <span class="inline-block mt-4 text-xs font-semibold underline underline-offset-4 text-anthracite">Voir la fiche chantier</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Garanties Réglementaires & Assurance Décennale -->
+  <section id="garanties" class="py-20 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-anthracite text-calcaire rounded-sm p-8 sm:p-12 lg:p-16 grid lg:grid-cols-12 gap-10 items-center border border-bronze/30">
+      <div class="lg:col-span-7 space-y-5">
+        <span class="text-xs uppercase tracking-[0.2em] text-bronze font-semibold">Conformité & Sécurité Juridique</span>
+        <h2 class="text-3xl sm:text-4xl font-bold leading-tight">
+          Des ouvrages couverts pendant 10 ans, des devis clairs et sans surprise.
+        </h2>
+        <p class="text-calcaire/80 text-sm sm:text-base leading-relaxed">
+          Conformément aux articles 1792 et suivants du Code civil (loi Spinetta) et à la loi Pinel, chaque devis remis par <strong>Les Compagnons de Valauris</strong> mentionne explicitement nos références d'assurance décennale et notre zone géographique de couverture. L'attestation nominative est jointe avant toute ouverture de chantier.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4 pt-3 text-sm">
+          <div class="p-4 bg-white/5 rounded-sm border border-white/10">
+            <span class="block text-bronze font-semibold">Assurance Décennale & RC Pro</span>
+            <span class="text-xs text-calcaire/75 mt-1 block">Contrat n° DEC-000000-TEST • France métropolitaine (PACA)</span>
+          </div>
+          <div class="p-4 bg-white/5 rounded-sm border border-white/10">
+            <span class="block text-bronze font-semibold">Devis Détaillé & Gratuit</span>
+            <span class="text-xs text-calcaire/75 mt-1 block">Visite technique sur site, métrés précis et planning d'exécution</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="atelier" class="lg:col-span-5 bg-calcaire text-anthracite p-7 rounded-sm space-y-4">
+        <h3 class="text-2xl font-bold">L'Atelier de Valauris-sur-Verdon</h3>
+        <p class="text-sm text-pierre leading-relaxed">
+          Notre dépôt et atelier de taille sont implantés au cœur du haut-pays varois, nous permettant d'intervenir rapidement sur l'ensemble du secteur du Verdon et de la Provence Verte.
+        </p>
+        <ul class="space-y-2.5 text-sm border-t border-anthracite/10 pt-4">
+          <li><strong>Adresse :</strong> 14 Chemin des Carriers, ZA Les Oliviers, 04990 Valauris-sur-Verdon (Fictif)</li>
+          <li><strong>Horaires bureau :</strong> Lundi au Vendredi, 07h30 – 18h00</li>
+          <li><strong>Fixe atelier :</strong> <a href="tel:0400000000" class="text-terracotta font-semibold">04 00 00 00 00</a></li>
+          <li><strong>Mobile chantier :</strong> <a href="tel:0600000000" class="text-terracotta font-semibold">06 00 00 00 00</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Contact & Formulaire d'Étude Chiffrée -->
+  <section id="devis" class="py-20 lg:py-28 bg-lin/60 border-t border-anthracite/10">
+    <div id="contact" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Étude Technique</span>
+        <h2 class="text-3xl sm:text-5xl font-bold text-anthracite mt-2">
+          Parlons de votre projet de maçonnerie
+        </h2>
+        <p class="text-pierre mt-3 max-w-xl mx-auto text-sm sm:text-base">
+          Décrivez la nature de vos travaux et la commune du chantier. Nous vous recontactons sous 48 heures ouvrées pour convenir d'une visite sur place.
+        </p>
+      </div>
+
+      <form id="quote-form" class="bg-white p-7 sm:p-10 rounded-sm border border-anthracite/10 shadow-sm space-y-6">
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label for="nom" class="block text-xs font-semibold uppercase tracking-wider text-anthracite mb-2">Nom & Prénom *</label>
+            <input type="text" id="nom" required placeholder="Ex. Jean Martin" class="w-full px-4 py-3 bg-calcaire border border-anthracite/15 rounded-sm text-sm focus:outline-none focus:border-terracotta" />
+          </div>
+          <div>
+            <label for="telephone" class="block text-xs font-semibold uppercase tracking-wider text-anthracite mb-2">Téléphone *</label>
+            <input type="tel" id="telephone" required placeholder="06 00 00 00 00" class="w-full px-4 py-3 bg-calcaire border border-anthracite/15 rounded-sm text-sm focus:outline-none focus:border-terracotta" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-anthracite mb-2">Adresse e-mail *</label>
+            <input type="email" id="email" required placeholder="contact@exemple-fictif.fr" class="w-full px-4 py-3 bg-calcaire border border-anthracite/15 rounded-sm text-sm focus:outline-none focus:border-terracotta" />
+          </div>
+          <div>
+            <label for="commune" class="block text-xs font-semibold uppercase tracking-wider text-anthracite mb-2">Commune du chantier *</label>
+            <input type="text" id="commune" required placeholder="Ex. Valauris-sur-Verdon (04990)" class="w-full px-4 py-3 bg-calcaire border border-anthracite/15 rounded-sm text-sm focus:outline-none focus:border-terracotta" />
+          </div>
+        </div>
+
+        <div>
+          <label for="prestation" class="block text-xs font-semibold uppercase tracking-wider text-anthracite mb-2">Type de travaux envisagés</label>
+          <select id="prestation" class="w-full px-4 py-3 bg-calcaire border border-anthracite/15 rounded-sm text-sm focus:outline-none focus:border-terracotta">
+            <option value="Bâti Ancien & Pierre Sèche">Bâti Ancien & Pierre Sèche</option>
+            <option value="Gros Œuvre & Extensions">Gros Œuvre & Extensions</option>
+            <option value="Enduits Chaux & Couverture">Enduits Chaux & Couverture</option>
+            <option value="Terrasses, Bassins & Murets">Terrasses, Bassins & Murets</option>
+            <option value="Autre projet sur mesure">Autre projet sur mesure</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-anthracite mb-2">Description du projet (surfaces, accès, délais souhaités) *</label>
+          <textarea id="message" rows="4" required placeholder="Précisez l'état actuel du bâti, les dimensions approximatives..." class="w-full px-4 py-3 bg-calcaire border border-anthracite/15 rounded-sm text-sm focus:outline-none focus:border-terracotta"></textarea>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <input type="checkbox" id="rgpd" required class="mt-1 accent-terracotta" />
+          <label for="rgpd" class="text-xs text-pierre leading-relaxed">
+            J'accepte que les informations saisies soient utilisées uniquement par <strong>Les Compagnons de Valauris</strong> pour me recontacter dans le cadre de ma demande de devis, conformément à la <button type="button" onclick="openLegalModal('rgpd')" class="underline text-anthracite">politique de confidentialité</button>.
+          </label>
+        </div>
+
+        <button type="submit" class="w-full py-4 bg-anthracite text-calcaire font-semibold text-sm uppercase tracking-wider rounded-sm hover:bg-terracotta transition-colors">
+          Envoyer ma demande d'étude
+        </button>
+
+        <div id="form-feedback" class="hidden p-4 bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm rounded-sm">
+          Merci ! Votre demande d'étude (mode démonstration) a bien été enregistrée. Notre conducteur de travaux vous rappellera sous 48h.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pied de page complet & réglementaire -->
+  <footer class="bg-anthracite text-calcaire/80 pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+      <div class="md:col-span-2 space-y-3">
+        <span class="font-editorial text-2xl font-bold text-white">Les Compagnons de Valauris</span>
+        <p class="text-sm text-calcaire/70 max-w-md leading-relaxed">
+          Entreprise artisanale fictive de maçonnerie générale, taille de pierre et rénovation du patrimoine bâti à Valauris-sur-Verdon.
+        </p>
+        <p class="text-xs text-bronze">
+          Avertissement : Site modèle de démonstration — coordonnées et numéros fictifs.
+        </p>
+      </div>
+
+      <div class="space-y-2 text-sm">
+        <h4 class="font-sans text-xs uppercase tracking-widest text-white font-semibold mb-3">Coordonnées</h4>
+        <p>14 Chemin des Carriers, 04990 Valauris-sur-Verdon</p>
+        <p>Tél. fixe : <a href="tel:0400000000" class="hover:text-white">04 00 00 00 00</a></p>
+        <p>Tél. mobile : <a href="tel:0600000000" class="hover:text-white">06 00 00 00 00</a></p>
+        <p>E-mail : contact@compagnons-valauris-demo.fr</p>
+      </div>
+
+      <div class="space-y-2 text-sm">
+        <h4 class="font-sans text-xs uppercase tracking-widest text-white font-semibold mb-3">Informations Légales</h4>
+        <ul class="space-y-2">
+          <li><button onclick="openLegalModal('mentions')" class="hover:text-white transition-colors">Mentions légales & Décennale</button></li>
+          <li><button onclick="openLegalModal('cgv')" class="hover:text-white transition-colors">CGV & Médiation consommation</button></li>
+          <li><button onclick="openLegalModal('rgpd')" class="hover:text-white transition-colors">Politique de confidentialité (RGPD)</button></li>
+          <li><button onclick="showCookieBanner()" class="hover:text-white transition-colors">Gestion des cookies</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-calcaire/50">
+      <p>© 2026 Les Compagnons de Valauris — Tous droits réservés (Site fictif d'exemple).</p>
+      <p>SIRET fictif : 000 000 000 00019 • RM / RCS Manosque (Exemple)</p>
+    </div>
+  </footer>
+
+  <!-- Modale Fiche Chantier -->
+  <div id="project-modal" class="hidden fixed inset-0 z-50 bg-anthracite/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-calcaire max-w-xl w-full rounded-sm p-7 sm:p-8 relative border border-anthracite/15 shadow-2xl">
+      <button onclick="closeProjectModal()" aria-label="Fermer" class="absolute top-5 right-5 text-pierre hover:text-anthracite text-xl font-bold">✕</button>
+      <span id="modal-location" class="text-xs uppercase tracking-widest text-terracotta font-bold"></span>
+      <h3 id="modal-title" class="text-3xl font-bold text-anthracite mt-1"></h3>
+      <p id="modal-desc" class="text-sm text-pierre mt-4 leading-relaxed"></p>
+      <div class="mt-6 pt-4 border-t border-anthracite/10 grid grid-cols-2 gap-4 text-xs">
+        <div>
+          <span class="block uppercase text-pierre font-semibold">Durée du chantier</span>
+          <span id="modal-duration" class="text-anthracite font-bold text-sm mt-0.5 block"></span>
+        </div>
+        <div>
+          <span class="block uppercase text-pierre font-semibold">Matériaux mis en œuvre</span>
+          <span id="modal-materials" class="text-anthracite font-bold text-sm mt-0.5 block"></span>
+        </div>
+      </div>
+      <div class="mt-7 flex justify-end gap-3">
+        <button onclick="closeProjectModal()" class="px-5 py-2.5 border border-anthracite/20 text-xs font-semibold uppercase tracking-wider rounded-sm">Fermer</button>
+        <a href="#devis" onclick="closeProjectModal()" class="px-5 py-2.5 bg-anthracite text-calcaire text-xs font-semibold uppercase tracking-wider rounded-sm hover:bg-terracotta">Projet similaire</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modale Mentions Légales / CGV / RGPD -->
+  <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-anthracite/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-calcaire max-w-2xl w-full max-h-[85vh] overflow-y-auto rounded-sm p-7 sm:p-9 relative border border-anthracite/15 shadow-2xl">
+      <button onclick="closeLegalModal()" aria-label="Fermer" class="absolute top-5 right-5 text-pierre hover:text-anthracite text-xl font-bold">✕</button>
+      <div id="legal-content" class="prose prose-sm text-anthracite space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- Bandeau Cookies RGPD -->
+  <div id="cookie-banner" class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:max-w-md z-40 bg-anthracite text-calcaire p-5 rounded-sm shadow-2xl border border-bronze/40">
+    <p class="text-xs leading-relaxed text-calcaire/85">
+      Ce site de démonstration utilise uniquement des témoins techniques essentiels à son bon fonctionnement. Aucun traceur publicitaire tiers n'est activé sans votre accord.
+    </p>
+    <div class="mt-4 flex items-center gap-2.5 justify-end">
+      <button onclick="dismissCookies()" class="px-3.5 py-1.5 text-xs border border-white/25 rounded-sm hover:bg-white/10">Refuser</button>
+      <button onclick="dismissCookies()" class="px-4 py-1.5 text-xs bg-terracotta text-white font-semibold rounded-sm hover:bg-terracotta/90">Accepter</button>
+    </div>
+  </div>
+
+  <script>
+    // Menu mobile
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Pré-sélection prestation vers formulaire
+    function selectPrestation(value) {
+      const select = document.getElementById('prestation');
+      select.value = value;
+      document.getElementById('devis').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Filtres projets
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectItems = document.querySelectorAll('.project-item');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-anthracite', 'text-calcaire');
+          b.classList.add('bg-calcaire', 'text-anthracite');
+        });
+        btn.classList.remove('bg-calcaire', 'text-anthracite');
+        btn.classList.add('bg-anthracite', 'text-calcaire');
+
+        const filter = btn.dataset.filter;
+        projectItems.forEach(item => {
+          if (filter === 'all' || item.dataset.category === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Modale chantier
+    function openProjectModal(title, location, desc, duration, materials) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-location').textContent = location;
+      document.getElementById('modal-desc').textContent = desc;
+      document.getElementById('modal-duration').textContent = duration;
+      document.getElementById('modal-materials').textContent = materials;
+      document.getElementById('project-modal').classList.remove('hidden');
+    }
+    function closeProjectModal() {
+      document.getElementById('project-modal').classList.add('hidden');
+    }
+
+    // Contenus légaux
+    const legalTexts = {
+      mentions: `
+        <h3 class="font-editorial text-3xl font-bold">Mentions Légales & Assurance Décennale</h3>
+        <p class="text-xs text-terracotta font-semibold uppercase">Document d'exemple pour site fictif de démonstration</p>
+        <p class="text-sm"><strong>Raison sociale :</strong> SARL Les Compagnons de Valauris (Entreprise fictive)</p>
+        <p class="text-sm"><strong>Siège social :</strong> 14 Chemin des Carriers, ZA Les Oliviers, 04990 Valauris-sur-Verdon</p>
+        <p class="text-sm"><strong>Contact :</strong> 04 00 00 00 00 / 06 00 00 00 00 — contact@compagnons-valauris-demo.fr</p>
+        <p class="text-sm"><strong>Immatriculation :</strong> SIRET 000 000 000 00019 • Code APE 4399C (Travaux de maçonnerie générale)</p>
+        <p class="text-sm"><strong>Assurance Responsabilité Civile Décennale (Loi Pinel) :</strong> Contrat fictif n° DEC-000000-TEST souscrit auprès de BâtiAssur France (Paris), couvrant les activités de maçonnerie générale, pierre de taille et gros œuvre sur le territoire français.</p>
+      `,
+      cgv: `
+        <h3 class="font-editorial text-3xl font-bold">Conditions Générales de Prestation & Médiation</h3>
+        <p class="text-sm"><strong>1. Devis et validité :</strong> Nos devis détaillés sont gratuits et valables 30 jours à compter de leur émission.</p>
+        <p class="text-sm"><strong>2. Droit de rétractation :</strong> Pour tout contrat conclu hors établissement avec un client particulier, un délai légal de rétractation de 14 jours s'applique conformément aux articles L.221-18 et suivants du Code de la consommation.</p>
+        <p class="text-sm"><strong>3. Médiation de la consommation :</strong> Conformément à l'article L.612-1 du Code de la consommation, en cas de litige non résolu à l'amiable, le client particulier peut saisir gratuitement le Médiateur de la Consommation du Bâtiment (exemple : CM2C / Médiation BTP).</p>
+      `,
+      rgpd: `
+        <h3 class="font-editorial text-3xl font-bold">Politique de Confidentialité (RGPD)</h3>
+        <p class="text-sm"><strong>Responsable du traitement :</strong> Les Compagnons de Valauris (04990 Valauris-sur-Verdon).</p>
+        <p class="text-sm"><strong>Finalité et durée :</strong> Les données collectées via le formulaire (nom, téléphone, e-mail, commune du projet) servent exclusivement à l'établissement de devis et au suivi commercial, conservées pendant 3 ans maximum.</p>
+        <p class="text-sm"><strong>Vos droits :</strong> Vous disposez d'un droit d'accès, de rectification et de suppression en écrivant à contact@compagnons-valauris-demo.fr ou auprès de la CNIL.</p>
+      `
+    };
+
+    function openLegalModal(type) {
+      document.getElementById('legal-content').innerHTML = legalTexts[type] || '';
+      document.getElementById('legal-modal').classList.remove('hidden');
+    }
+    function closeLegalModal() {
+      document.getElementById('legal-modal').classList.add('hidden');
+    }
+
+    // Cookies
+    function dismissCookies() {
+      document.getElementById('cookie-banner').classList.add('hidden');
+    }
+    function showCookieBanner() {
+      document.getElementById('cookie-banner').classList.remove('hidden');
+    }
+
+    // Soumission formulaire démo
+    document.getElementById('quote-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('form-feedback').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
